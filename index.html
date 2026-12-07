@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="St. Andrews Public Inter College, Nidhauli Kalan, Etah, Uttar Pradesh. Nursery to Class XII.">
+  <title>St. Andrews Public Inter College | Nidhauli Kalan, Etah</title>
+  <style>
+    :root{--navy:#102b55;--blue:#17447d;--gold:#d6ad52;--cream:#fbf8f0;--ink:#17243a;--muted:#64748b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none} .container{width:min(1120px,92%);margin:auto}
+    .topbar{background:var(--navy);color:#fff;font-size:13px;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 16px #102b5510}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:13px 0}
+    .brand{display:flex;align-items:center;gap:12px;min-width:0}.crest{width:54px;height:62px;flex:none}
+    .brand strong{display:block;color:var(--navy);font-size:16px;line-height:1.2}.brand span{font-size:11px;color:var(--muted);letter-spacing:1.2px}
+    nav{display:flex;gap:19px;align-items:center;font-size:13px;font-weight:700;color:#253957}
+    nav a:hover{color:#b3862f}.menu{display:none;border:0;background:var(--navy);color:#fff;border-radius:8px;padding:9px 12px;font-size:18px}
+    .hero{background:linear-gradient(115deg,#0d254aee,#17447dcc),url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;min-height:510px;display:flex;align-items:center}
+    .hero-content{max-width:690px;padding:75px 0}.eyebrow{color:#f1d58d;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(34px,5vw,58px);line-height:1.08;margin:15px 0}.hero p{font-size:18px;color:#e5edf8;max-width:570px}
+    .btn{display:inline-block;padding:12px 21px;border-radius:5px;font-weight:700;font-size:14px;margin:10px 9px 0 0}
+    .btn-gold{background:var(--gold);color:#182b49}.btn-outline{border:1px solid #ffffffa8;color:#fff}
+    .quick{background:var(--cream);border-bottom:1px solid #eee}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:23px 0;text-align:center}
+    .quick strong{display:block;color:var(--navy);font-size:18px}.quick span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+    section{padding:75px 0}.section-tag{color:#a77d29;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    h2{color:var(--navy);font-size:clamp(27px,3vw,38px);line-height:1.2;margin:8px 0 15px}
+    .lead{color:var(--muted);max-width:690px;margin:0 auto 35px}.center{text-align:center}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .photo-frame{min-height:340px;border-radius:12px;background:linear-gradient(#102b5530,#102b5550),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85') center/cover;box-shadow:16px 16px 0 var(--cream)}
+    .about-copy p{color:var(--muted)}.principal{margin-top:22px;padding:17px 20px;border-left:4px solid var(--gold);background:var(--cream)}
+    .principal strong{display:block;color:var(--navy)}.principal span{font-size:13px;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .card{padding:25px;border:1px solid #e8edf3;border-radius:10px;background:#fff;box-shadow:0 8px 24px #102b5508}
+    .card .num{color:#bd913b;font-size:13px;font-weight:800;letter-spacing:1px}.card h3{color:var(--navy);margin:8px 0}.card p{color:var(--muted);font-size:14px;margin:0}
+    .academics{background:var(--cream)}.admission{background:linear-gradient(110deg,var(--navy),#1c4a82);color:#fff}
+    .admission h2{color:#fff}.admission p{color:#e1eaf6;max-width:700px}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery-grid img{width:100%;height:210px;object-fit:cover;border-radius:9px;background:#e9edf2}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-box{padding:25px;background:var(--cream);border-radius:10px}
+    .contact-box p{margin:7px 0;color:var(--muted)}.contact-box strong{color:var(--navy)}
+    footer{background:#0a1e3a;color:#dbe5f2;padding:35px 0 18px}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer small{color:#aabbd1}
+    .notice{font-size:12px;color:#7a8798;margin-top:16px}
+    @media(max-width:800px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 5%;box-shadow:0 12px 18px #102b5518;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{min-height:470px}.quick-grid{gap:8px}.quick strong{font-size:15px}}
+    @media(max-width:520px){.cards,.gallery-grid{grid-template-columns:1fr}.gallery-grid img{height:220px}.brand strong{font-size:13px}.brand span{font-size:9px}.crest{width:45px;height:54px}.quick-grid{grid-template-columns:1fr}.quick-grid>div{padding:6px}.hero-content{padding:60px 0}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Nidhauli Kalan, Etah, Uttar Pradesh, India</span><span>Nursery to Class XII</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="St. Andrews Public Inter College home">
+        <svg class="crest" viewBox="0 0 80 92" role="img" aria-label="School crest">
+          <path d="M8 8H72V54Q69 73 40 86Q11 73 8 54Z" fill="#102b55" stroke="#d6ad52" stroke-width="4"/>
+          <path d="M18 18H62V52Q60 66 40 76Q20 66 18 52Z" fill="none" stroke="#d6ad52" stroke-width="1.5"/>
+          <path d="M22 43Q31 35 40 43Q49 35 58 43V58Q49 51 40 59Q31 51 22 58Z" fill="#fff"/>
+          <path d="M40 43V59" stroke="#d6ad52" stroke-width="2"/>
+          <path d="M40 19V34M34 25H46" stroke="#d6ad52" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="40" cy="18" r="4" fill="#d6ad52"/>
+        </svg>
+        <div><strong>ST. ANDREWS<br>PUBLIC INTER COLLEGE</strong><span>LEARN • GROW • ACHIEVE</span></div>
+      </a>
+      <button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+      <nav>
+        <a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#academics">ACADEMICS</a><a href="#facilities">FACILITIES</a><a href="#gallery">GALLERY</a><a href="#admission">ADMISSIONS</a><a href="#contact">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home"><div class="container"><div class="hero-content">
+      <div class="eyebrow">Welcome to St. Andrews</div>
+      <h1>Building Bright Futures Through Education</h1>
+      <p>A place where young minds are encouraged to learn, grow and work towards a brighter tomorrow.</p>
+      <a class="btn btn-gold" href="#admission">Admission Enquiry</a><a class="btn btn-outline" href="#about">Discover Our School</a>
+    </div></div></section>
+    <div class="quick"><div class="container quick-grid">
+      <div><strong>Nursery – XII</strong><span>Classes</span></div><div><strong>Etah, Uttar Pradesh</strong><span>Our Location</span></div><div><strong>Learning for Life</strong><span>Our Focus</span></div>
+    </div></div>
+
+    <section id="about"><div class="container about-grid">
+      <div class="photo-frame" role="img" aria-label="Students learning in a classroom"></div>
+      <div class="about-copy"><div class="section-tag">About our institution</div><h2>Welcome to St. Andrews Public Inter College</h2>
+        <p>St. Andrews Public Inter College, located in Nidhauli Kalan, Etah, Uttar Pradesh, welcomes students from Nursery to Class XII.</p>
+        <p>Our aim is to support students in building knowledge, confidence, curiosity and a responsible outlook towards life. We believe that education is a shared journey between students, teachers and families.</p>
+        <div class="principal"><strong>Mr. Manvendra Singh Chauhan</strong><span>Principal</span></div>
+      </div>
+    </div></section>
+
+    <section class="academics" id="academics"><div class="container center">
+      <div class="section-tag">Academic journey</div><h2>Learning at Every Stage</h2><p class="lead">A learning journey designed to support students as they progress from their first school experiences to senior classes.</p>
+      <div class="cards">
+        <article class="card"><div class="num">01 / FOUNDATION</div><h3>Nursery – Class V</h3><p>Building early confidence, curiosity and essential learning habits.</p></article>
+        <article class="card"><div class="num">02 / MIDDLE SCHOOL</div><h3>Class VI – VIII</h3><p>Strengthening concepts, independent thinking and learning skills.</p></article>
+        <article class="card"><div class="num">03 / SENIOR SCHOOL</div><h3>Class IX – XII</h3><p>Developing subject knowledge and preparing for future pathways.</p></article>
+      </div>
+    </div></section>
+
+    <section id="facilities"><div class="container center">
+      <div class="section-tag">School life</div><h2>A Supportive Learning Environment</h2><p class="lead">This section can be updated with the school's confirmed facilities and activities.</p>
+      <div class="cards">
+        <article class="card"><div class="num">01</div><h3>Learning Spaces</h3><p>Add details and photographs of classrooms and learning areas.</p></article>
+        <article class="card"><div class="num">02</div><h3>Activities</h3><p>Showcase school events, celebrations, sports and student activities.</p></article>
+        <article class="card"><div class="num">03</div><h3>Student Support</h3><p>Share the school's approach to student guidance and development.</p></article>
+      </div>
+    </div></section>
+
+    <section id="gallery" class="academics"><div class="container center">
+      <div class="section-tag">Moments at school</div><h2>School Gallery</h2><p class="lead">Replace these sample photographs with real school photos when available.</p>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="Students in a classroom">
+        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80" alt="Teacher helping students">
+        <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=700&q=80" alt="Students participating in an activity">
+      </div>
+    </div></section>
+
+    <section class="admission" id="admission"><div class="container">
+      <div class="section-tag">Join our school community</div><h2>Admissions Enquiry</h2>
+      <p>For admission-related information, please contact the school office. The official phone number and admission process can be added here once confirmed.</p>
+      <a class="btn btn-gold" href="#contact">View Contact Details</a>
+    </div></section>
+
+    <section id="contact"><div class="container">
+      <div class="section-tag">Get in touch</div><h2>Contact the School</h2>
+      <div class="contact-grid">
+        <div><p class="lead" style="margin:0">We welcome parents and visitors who would like to know more about St. Andrews Public Inter College.</p></div>
+        <div class="contact-box">
+          <p><strong>School Name</strong><br>St. Andrews Public Inter College</p>
+          <p><strong>Address</strong><br>Nidhauli Kalan, Etah, Uttar Pradesh, India</p>
+          <p><strong>Principal</strong><br>Mr. Manvendra Singh Chauhan</p>
+          <p><strong>Phone</strong><br>Official contact number to be added</p>
+          <p><strong>Email</strong><br>Official email address to be added</p>
+        </div>
+      </div>
+      <p class="notice">Please verify all school details and replace sample images before publishing this website officially.</p>
+    </div></section>
+  </main>
+  <footer><div class="container"><div class="foot"><div><strong>ST. ANDREWS PUBLIC INTER COLLEGE</strong><br><small>Nidhauli Kalan, Etah, Uttar Pradesh</small></div><div><small>Nursery to Class XII · Learn • Grow • Achieve</small></div></div><hr style="border:0;border-top:1px solid #ffffff22;margin:23px 0"><small>© <span id="year"></span> St. Andrews Public Inter College. All rights reserved.</small></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));</script>
+</body>
+</html>
